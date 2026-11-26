@@ -1,0 +1,123 @@
+/* sepa.css — halaman Pulau Sepa. Dipakai bersama style.css + pricelist.css */
+.ip-hero__media.is-empty{background:linear-gradient(135deg,#0b3b4a,#1b7f8c 55%,#e8d9b5)}
+.sp-sec{margin:0 0 54px}
+.sp-sec>h2{margin:0 0 8px}
+.sp-sec>.sp-lead{color:var(--text-muted);margin:0 0 22px;max-width:720px}
+
+/* foto + placeholder */
+.sp-ph{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--bg-soft),var(--border));aspect-ratio:16/9}
+.sp-ph img{display:block;width:100%;height:100%;object-fit:contain}
+.sp-ph.is-empty::after{content:"Foto Pulau Sepa";position:absolute;inset:0;display:grid;place-items:center;color:var(--text-muted);font-size:13px;font-weight:600}
+
+/* daya tarik */
+.sp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sp-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.sp-card .sp-ph{border-radius:0}
+.sp-card .sp-gallery{touch-action:pan-y pinch-zoom}
+.sp-card .sp-gallery-slide .sp-ph{aspect-ratio:16/9}
+.sp-card__body{padding:16px 18px 20px}
+.sp-card__body h3{margin:0 0 6px;font-size:18px}
+.sp-card__body p{margin:0;color:var(--text-muted);font-size:14.5px;line-height:1.6}
+
+/* fasilitas */
+.sp-fac{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px 22px}
+.sp-fac li{position:relative;padding:12px 14px 12px 40px;background:var(--bg-card);border:1px solid var(--border);border-radius:12px;font-size:14.5px}
+.sp-fac li::before{content:"✓";position:absolute;left:14px;top:11px;color:var(--brand);font-weight:800}
+.sp-note{margin:12px 0 0;color:var(--text-muted);font-size:13.5px}
+
+/* paket */
+.sp-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.sp-tab{font:inherit;font-weight:600;padding:10px 20px;border-radius:999px;border:1px solid var(--border);background:var(--bg-card);color:var(--text);cursor:pointer}
+.sp-tab:hover{border-color:var(--brand);color:var(--brand)}
+.sp-tab.is-active{background:var(--brand-dark);border-color:var(--brand-dark);color:var(--bg)}
+
+.sp-panel{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.sp-price{font-size:30px;font-weight:800;margin:0 0 4px;color:var(--brand-dark)}
+.sp-price small{font-size:15px;font-weight:600;color:var(--text-muted)}
+.sp-panel h3{margin:22px 0 10px;font-size:17px}
+.sp-list{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.sp-list li{position:relative;padding-left:24px;line-height:1.55}
+.sp-list li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:800}
+
+/* kotak villa */
+.sp-villas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0 0 22px}
+.sp-villas.is-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sp-villa{
+  display:grid; grid-template-rows:minmax(0,1fr) 8rem; min-width:0;
+  height:clamp(17rem,24vw,20rem); padding:0; overflow:hidden;
+  font:inherit; text-align:left; color:var(--text); cursor:pointer;
+  background:var(--bg-card); border:1px solid var(--border); border-radius:10px;
+}
+.sp-villa:hover{border-color:var(--brand)}
+.sp-villa.is-active{border-color:var(--brand-dark)}
+.sp-villa .sp-ph{width:100%;height:100%;min-height:0;aspect-ratio:auto}
+.sp-villa--carousel{display:flex;flex-direction:column;height:auto;min-height:0;min-width:0;cursor:pointer}
+.sp-villa--carousel .sp-suite-frame{display:flex;flex-direction:column;max-width:none;height:100%;min-width:0;border:0;border-radius:0;box-shadow:none;background:transparent}
+.sp-villa--carousel .sp-suite-media{flex:0 0 auto;min-width:0}
+.sp-villa--carousel .sp-gallery-slide .sp-ph{aspect-ratio:16/9}
+.sp-villa--carousel .sp-suite-caption{padding:10px 12px 6px}
+.sp-villa--carousel .sp-suite-caption h3{margin-bottom:6px;font-size:17px}
+.sp-villa--carousel .sp-suite-caption p{font-size:13px}
+.sp-villa--carousel .sp-suite-booking{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding:0 12px 12px}
+.sp-villa--carousel .sp-suite-booking strong{font-size:13px;white-space:nowrap}
+.sp-villa--carousel .sp-suite-booking .btn{padding:8px 12px;font-size:13px}
+.sp-villa__body{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:8px;padding:12px 14px 14px;min-height:0}
+.sp-villa__copy{overflow-y:auto;overflow-wrap:anywhere;scrollbar-width:thin}
+.sp-villa__body strong{display:block;font-size:16px}
+.sp-villa__tagline{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:var(--text-muted)}
+.sp-villa__action{font:inherit;font-size:14px;font-weight:700;color:var(--accent)}
+.sp-hint{color:var(--text-muted);margin:0 0 18px;font-size:14px}
+
+.sp-villa-detail-toggle{margin:0 12px 12px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:var(--bg-card);color:var(--brand-dark);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.sp-villa-detail-toggle:hover{border-color:var(--brand)}
+.sp-villa-detail-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.sp-rates-wrap{max-width:100%;overflow-x:auto;margin-top:22px}
+.sp-rates{width:100%;border-collapse:collapse;font-size:14px;text-align:left}
+.sp-rates caption{text-align:left;font-size:17px;font-weight:700;margin-bottom:10px}
+.sp-rates th,.sp-rates td{padding:12px;border-bottom:1px solid var(--border)}
+.sp-rates thead{background:var(--bg-soft)}
+.sp-rates td{white-space:nowrap}
+.sp-detail{margin-top:6px;border-top:1px dashed var(--border);padding-top:6px}
+.sp-suite-frame{max-width:560px;overflow:hidden;border:1px solid var(--border);border-radius:18px;background:var(--bg-card);box-shadow:var(--shadow)}
+.sp-suite-media{position:relative}
+.sp-gallery{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;touch-action:pan-x;cursor:grab;scrollbar-width:none}
+.sp-gallery::-webkit-scrollbar{display:none}
+.sp-gallery.is-dragging{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.sp-gallery.is-loop-resetting{scroll-snap-type:none;scroll-behavior:auto}
+.sp-gallery-slide{flex:0 0 100%;width:100%;scroll-snap-align:start}
+.sp-gallery-slide .sp-ph{width:100%;aspect-ratio:4/3}
+.sp-gallery-slide .sp-ph img{opacity:.9;transform:scale(1.015);transition:opacity .35s ease,transform .55s cubic-bezier(.22,.61,.36,1)}
+.sp-gallery-slide.is-current .sp-ph img{opacity:1;transform:scale(1)}
+.sp-gallery .sp-ph img{object-fit:cover;pointer-events:none;user-select:none;-webkit-user-drag:none}
+.sp-suite-badges{position:absolute;top:14px;right:14px;display:flex;align-items:center;gap:8px}
+.sp-suite-favorite,.sp-suite-badge{display:grid;min-height:40px;place-items:center;border-radius:999px;background:rgba(255,255,255,.94);color:#182a44;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.sp-suite-favorite{width:40px;padding:0;border:0;cursor:pointer;color:#8793a7;touch-action:manipulation}
+.sp-suite-favorite svg{width:19px;height:19px;fill:transparent;stroke:currentColor;stroke-width:1.8;transition:fill .18s ease,color .18s ease}
+.sp-suite-favorite:hover{color:#e11d48}
+.sp-suite-favorite.is-active{color:#e11d48}
+.sp-suite-favorite.is-active svg{fill:currentColor}
+.sp-suite-favorite:focus-visible{outline:2px solid #e11d48;outline-offset:3px}
+.sp-suite-badge{padding:0 14px;font-size:13px;font-weight:600;white-space:nowrap}
+.sp-gallery-dots{position:absolute;right:0;bottom:12px;left:0;display:flex;justify-content:center;gap:8px}
+.sp-gallery-dot{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:rgba(35,47,63,.3);cursor:pointer}
+.sp-gallery-dot[aria-current="true"]{background:#0878f9}
+.sp-gallery-dot:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.sp-suite-caption{padding:20px 24px 18px}
+.sp-suite-caption h3{margin:0 0 8px;font-family:Georgia,"Times New Roman",serif;font-size:24px}
+.sp-suite-caption p{display:flex;align-items:center;gap:8px;margin:0;color:var(--text-muted);font-size:14px}
+.sp-suite-caption p svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sp-info{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 22px;margin:0}
+.sp-info div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--border);font-size:14.5px}
+.sp-info dt{color:var(--text-muted)}
+.sp-info dd{margin:0;font-weight:600;text-align:right}
+.sp-day{margin:0 0 14px}
+.sp-day h4{margin:0 0 6px;font-size:15px}
+.sp-day ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.sp-day li{display:grid;grid-template-columns:110px 1fr;gap:12px;font-size:14.5px;line-height:1.55}
+.sp-day li b{color:var(--brand-dark);font-weight:700}
+.sp-cta{margin-top:20px}
+
+@media (max-width:980px){.sp-grid{grid-template-columns:repeat(2,1fr)}.sp-villas,.sp-villas.is-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.sp-grid,.sp-fac,.sp-info{grid-template-columns:1fr}.sp-panel{padding:18px}.sp-day li{grid-template-columns:1fr;gap:0}.sp-price{font-size:25px}.sp-suite-caption{padding:16px 18px}.sp-suite-caption h3{font-size:21px}}
+@media (max-width:560px){.sp-villas,.sp-villas.is-3{grid-template-columns:minmax(0,1fr)}.sp-villa--carousel .sp-suite-caption{padding:10px 12px 6px}.sp-villa--carousel .sp-suite-caption h3{font-size:clamp(16px,5vw,19px)}.sp-suite-badges{top:8px;right:8px;gap:6px}.sp-suite-favorite,.sp-suite-badge{min-height:34px}.sp-suite-favorite{width:34px}.sp-suite-favorite svg{width:16px;height:16px}.sp-suite-badge{padding:0 10px;font-size:12px}}
+@media (prefers-reduced-motion:reduce){.sp-suite-favorite svg{transition:none}.sp-gallery-slide .sp-ph img{transition:none;transform:none;opacity:1}}
